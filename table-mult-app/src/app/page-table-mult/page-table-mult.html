@@ -1,0 +1,7 @@
+<section class="mx-auto" style="max-width: 420px;">
+  <div class="mb-4">
+    <label for="n" class="form-label">Choisir une table de multiplication :</label>
+    <input id="n" type="number" class="form-control" [(ngModel)]="n">
+  </div>
+  <app-table-multiplication [n]="n()"></app-table-multiplication>
+</section>

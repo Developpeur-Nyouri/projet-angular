@@ -1,0 +1,15 @@
+<section>
+  <div class="mb-4" style="max-width: 320px;">
+    <label for="table-count" class="form-label">Nombre de tables :</label>
+    <input id="table-count" type="number" min="0" class="form-control"
+      [(ngModel)]="tableCount">
+  </div>
+
+  <div class="row g-3">
+    @for (n of tables(); track n) {
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <app-table-multiplication [n]="n"></app-table-multiplication>
+      </div>
+    }
+  </div>
+</section>

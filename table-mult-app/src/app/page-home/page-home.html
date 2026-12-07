@@ -1,0 +1,20 @@
+<section class="mx-auto" style="max-width: 520px;">
+  <div class="card shadow-sm">
+    <div class="card-header text-center fw-bold">Produit de deux facteurs</div>
+    <div class="card-body">
+      <div class="row g-3">
+        <div class="col-sm-6">
+          <label for="factor-a" class="form-label">Premier facteur</label>
+          <input id="factor-a" type="number" class="form-control" [(ngModel)]="factorA">
+        </div>
+        <div class="col-sm-6">
+          <label for="factor-b" class="form-label">Second facteur</label>
+          <input id="factor-b" type="number" class="form-control" [(ngModel)]="factorB">
+        </div>
+      </div>
+      <p class="mt-4 mb-0 text-center fs-4">
+        Produit : <strong>{{ product() }}</strong>
+      </p>
+    </div>
+  </div>
+</section>
